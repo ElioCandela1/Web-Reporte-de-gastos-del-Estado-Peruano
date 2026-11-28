@@ -239,10 +239,10 @@
     (async () => {
       try {
         [datos.anio, datos.funcion, datos.sector, datos.nivel] = await Promise.all([
-          cargarCSV("../data/processed/gasto_por_anio.csv"),
-          cargarCSV("../data/processed/gasto_por_funcion.csv"),
-          cargarCSV("../data/processed/gasto_por_sector.csv"),
-          cargarCSV("../data/processed/gasto_por_nivel.csv"),
+          cargarCSV("../data/gasto_por_anio.csv"),
+          cargarCSV("../data/gasto_por_funcion.csv"),
+          cargarCSV("../data/gasto_por_sector.csv"),
+          cargarCSV("../data/gasto_por_nivel.csv"),
         ]);
         renderAnual();
         renderTodo();
